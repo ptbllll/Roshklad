@@ -1,0 +1,97 @@
+body{
+    background: #ffffff;
+background: radial-gradient(circle,
+rgb(167, 150, 157) 0%, rgba(101, 161, 240, 1) 97%, rgba(148, 187, 233, 1) 100%);
+background-image: url(лондан.gif);
+background-repeat: no-repeat;
+background-size: contain;
+color: rgb(3, 11, 18);
+}
+h1{
+    text-align: center;
+   
+    background-color: rgb(81, 59, 207);
+}
+h2{
+    text-align: center;
+    background-color: rgb(134, 209, 215);
+}
+h3{
+    text-align: center;
+    
+    background-color: rgba(129, 255, 234, 0.259);
+}
+
+.img1{
+    width: 50px;
+    
+    position: absolute;
+    right: 180px;
+    top:890px;
+    z-index: 100;
+}
+.img2{
+    width: 20px;
+    z-index: 99;
+   
+    position: absolute;
+    right: 890px;
+    top: 10px;
+    
+}
+.grid{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 5px;
+    flex-wrap: wrap;
+    
+}
+
+.header{
+    height: 400px;
+    display: flex; 
+border: 5px solid cornflowerblue;
+}
+
+.google{
+    width: 100%;
+    height: 100%;
+    
+}
+
+.horodok img{
+    border: 7px solid crimson;
+}
+
+.map{
+    width: 50%;
+  
+    border: 5px solid rgb(85, 24, 214);
+}
+h4{
+   height: 600px;
+   width: 1300px;
+   background-color: rgb(142, 240, 188);
+   font-size: 50px;
+
+}
+h5{
+     text-align: center;
+     background-color: rgb(166, 236, 230);
+}
+.img4{
+width: 400px;
+    z-index: 99;
+   
+    position: absolute;
+    right: 890px;
+    top: 335px;
+}
+
+h6{
+ height: 100px;
+  font-size: 50px;
+    text-align: center;
+    background-color: rgb(84, 232, 106);
+}
